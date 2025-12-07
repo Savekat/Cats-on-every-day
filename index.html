@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cats for Each Day of the Week</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#3b82f6">
+    <meta name="description" content="A beautiful cat for each day of the week">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Cat-a-Day">
+    <link rel="apple-touch-icon" href="assets/icon-192x192.png">
+</head>
+<body>
+    <div class="container">
+        <h1>Cats for Each Day of the Week</h1>
+        <div class="week-container">
+            <div class="day-card" id="monday">
+                <h2>Monday</h2>
+                <div class="cat-container">
+                    <img src="" alt="Monday Cat" class="cat-image">
+                    <div class="loading">Loading cat...</div>
+                </div>
+            </div>
+            <div class="day-card" id="tuesday">
+                <h2>Tuesday</h2>
+                <div class="cat-container">
+                    <img src="" alt="Tuesday Cat" class="cat-image">
+                    <div class="loading">Loading cat...</div>
+                </div>
+            </div>
+            <div class="day-card" id="wednesday">
+                <h2>Wednesday</h2>
+                <div class="cat-container">
+                    <img src="" alt="Wednesday Cat" class="cat-image">
+                    <div class="loading">Loading cat...</div>
+                </div>
+            </div>
+            <div class="day-card" id="thursday">
+                <h2>Thursday</h2>
+                <div class="cat-container">
+                    <img src="" alt="Thursday Cat" class="cat-image">
+                    <div class="loading">Loading cat...</div>
+                </div>
+            </div>
+            <div class="day-card" id="friday">
+                <h2>Friday</h2>
+                <div class="cat-container">
+                    <img src="" alt="Friday Cat" class="cat-image">
+                    <div class="loading">Loading cat...</div>
+                </div>
+            </div>
+            <div class="day-card" id="saturday">
+                <h2>Saturday</h2>
+                <div class="cat-container">
+                    <img src="" alt="Saturday Cat" class="cat-image">
+                    <div class="loading">Loading cat...</div>
+                </div>
+            </div>
+            <div class="day-card" id="sunday">
+                <h2>Sunday</h2>
+                <div class="cat-container">
+                    <img src="" alt="Sunday Cat" class="cat-image">
+                    <div class="loading">Loading cat...</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        // Register service worker if supported
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', function() {
+                navigator.serviceWorker.register('service-worker.js')
+                    .then(function(registration) {
+                        console.log('ServiceWorker registration successful with scope: ', registration.scope);
+                    })
+                    .catch(function(error) {
+                        console.log('ServiceWorker registration failed: ', error);
+                    });
+            });
+        }
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
